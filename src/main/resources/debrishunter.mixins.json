@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "package": "com.debrishunter.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "BlockModelRendererMixin",
+    "CameraMixin",
+    "ChunkOcclusionDataBuilderMixin",
+    "EntityMixin",
+    "FluidRendererMixin",
+    "KeyboardInputMixin",
+    "MinecraftClientMixin",
+    "PlayerListEntryMixin",
+    "TextVisitFactoryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

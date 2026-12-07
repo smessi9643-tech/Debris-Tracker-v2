@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "debrishunter",
+  "version": "${version}",
+  "name": "Debris Hunter",
+  "description": "Finds, highlights and mines ancient debris. Press Right Ctrl (or use Mod Menu) for settings.",
+  "authors": ["you"],
+  "icon": "assets/debrishunter/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.debrishunter.DebrisHunter"],
+    "modmenu": ["com.debrishunter.gui.ModMenuIntegration"]
+  },
+  "mixins": ["debrishunter.mixins.json"],
+  "depends": {
+    "java": ">=21",
+    "minecraft": "${mc_version}",
+    "fabricloader": ">=0.18.0",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*",
+    "baritone": "*"
+  }
+}
